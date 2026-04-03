@@ -45,7 +45,7 @@
 
 <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
 <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-<li class="nav-item"><a class="nav-link" href="${pageContext.request.contextPath}/register">Register</a></li>
+<li class="nav-item"><a class="nav-link" href="${pageContext.request.contextPath}/user">Register</a></li>
 <li class="nav-item"><button class="btn btn-outline-light btn-sm" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button></li>
 <li class="nav-item"><button class="btn btn-light btn-sm" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up</button></li>
 

@@ -45,25 +45,20 @@
                     </div>
                     <table class="table table-borderless">
                         <tr>
-                            <th>Username</th>
-                            <td>${user.username}</td>
-                        </tr>
-                        <tr>
                             <th>First Name</th>
-                            <td>${user.firstName}</td>
+                            <td>${firstName}</td>
                         </tr>
                         <tr>
                             <th>Last Name</th>
-                            <td>${user.lastName}</td>
+                            <td>${lastName}</td>
                         </tr>
-                        
                         <tr>
-                            <th>Password</th>
-                            <td>${user.password}</td>
+                            <th>Username</th>
+                            <td>${username}</td>
                         </tr>
                         <tr>
                             <th>Contact Number</th>
-                            <td>${user.contactNumber}</td>
+                            <td>${contactNumber}</td>
                         </tr>
                     </table>
                     <div class="d-grid mt-3">
