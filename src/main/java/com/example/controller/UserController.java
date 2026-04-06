@@ -24,7 +24,7 @@ public class UserController {
 
     @GetMapping("/user")
     public String showRegisterForm() {
-        return "userForm";
+        return "redirect:/home";
     }
 
     @GetMapping("/user/summary")
