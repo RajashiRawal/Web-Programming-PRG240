@@ -1,151 +1,76 @@
 package com.example.controller;
 
-import com.example.dto.UserDTO;
-import com.example.model.User;
+import com.example.security.JwtUtil;
 import com.example.service.UserService;
-import jakarta.validation.Valid;
+import jakarta.servlet.http.HttpSession;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
-import org.springframework.validation.BindingResult;
-import org.springframework.validation.FieldError;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-
+/**
+ * Handles user registration, login, and logout.
+ * Stores the logged-in username and JWT token in the HTTP session.
+ * See AUTHENTICATION_DOCUMENTATION.md for full details.
+ */
 @Controller
 public class UserController {
+
+    private static final Logger logger = LoggerFactory.getLogger(UserController.class);
 
     @Autowired
     private UserService userService;
 
-    @GetMapping("/user")
-    public String showRegisterForm() {
-        return "redirect:/home";
+    @Autowired
+    private JwtUtil jwtUtil;
+
+    // ==================== LOGIN ====================
+
+    @GetMapping("/login")
+    public String showLoginPage() {
+        return "login";
     }
 
-    @GetMapping("/user/summary")
-    public String showSummary(
-            @RequestParam("firstName") String firstName,
-            @RequestParam("lastName") String lastName,
-            @RequestParam("username") String username,
-            @RequestParam("contactNumber") String contactNumber,
-            Model model) {
-        model.addAttribute("firstName", firstName);
-        model.addAttribute("lastName", lastName);
-        model.addAttribute("username", username);
-        model.addAttribute("contactNumber", contactNumber);
-        return "userSummary";
-    }
-
-    @PostMapping("/user")
-    public String registerUser(
-            @RequestParam("firstName") String firstName,
-            @RequestParam("lastName") String lastName,
+    @PostMapping("/login")
+    public String login(
             @RequestParam("username") String username,
             @RequestParam("password") String password,
-            @RequestParam("contactNumber") String contactNumber,
+            HttpSession session,
             Model model) {
-        User user = userService.registerUser(firstName, lastName, username, password, contactNumber);
-        model.addAttribute("user", user);
-        return "userSummary";
+
+        if (userService.authenticate(username, password)) {
+            session.setAttribute("loggedInUser", username);
+            // Generate a JWT token and store it in the session so that the
+            // employee form's JavaScript fetch() can send it in the Authorization
+            // header when calling JWT-protected API endpoints like /api/register.
+            String token = jwtUtil.generateToken(username);
+            session.setAttribute("jwtToken", token);
+            return "redirect:/register";
+        }
+
+        model.addAttribute("error", "Invalid username or password.");
+        return "login";
     }
 
-    @PostMapping("/api/users")
-    @ResponseBody
-    public ResponseEntity<?> createUser(
-            @Valid @RequestBody User user,
-            BindingResult bindingResult) {
-        if (bindingResult.hasErrors()) {
-            return buildErrorResponse(bindingResult);
-        }
-        User registered = userService.registerUser(
-                user.getFirstName(), user.getLastName(),
-                user.getUsername(), user.getPassword(), user.getContactNumber());
-        Map<String, Object> response = new HashMap<>();
-        response.put("status", "success");
-        response.put("message", "User registered successfully");
-        response.put("user", registered);
-        return ResponseEntity.ok(response);
+    // ==================== REGISTER (User Account) ====================
+
+    @GetMapping("/signup")
+    public String showSignupPage() {
+        return "signup";
     }
 
-    @GetMapping("/api/users")
-    @ResponseBody
-    public ResponseEntity<?> getAllUsers() {
-        List<UserDTO> users = userService.getAllUsers();
-        Map<String, Object> response = new HashMap<>();
-        response.put("status", "success");
-        response.put("count", users.size());
-        response.put("users", users);
-        return ResponseEntity.ok(response);
-    }
+    // User registration is now handled by the REST API at POST /api/auth/register
+    // (see AuthController). The signup form submits via JavaScript fetch().
 
-    @GetMapping("/api/users/{id}")
-    @ResponseBody
-    public ResponseEntity<?> getUserById(@PathVariable Long id) {
-        UserDTO user = userService.getUserById(id);
-        if (user == null) {
-            Map<String, Object> response = new HashMap<>();
-            response.put("status", "error");
-            response.put("message", "User not found with id: " + id);
-            return ResponseEntity.status(404).body(response);
-        }
-        Map<String, Object> response = new HashMap<>();
-        response.put("status", "success");
-        response.put("user", user);
-        return ResponseEntity.ok(response);
-    }
+    // ==================== LOGOUT ====================
 
-    @PutMapping("/api/users/{id}")
-    @ResponseBody
-    public ResponseEntity<?> updateUser(
-            @PathVariable Long id,
-            @Valid @RequestBody UserDTO userDTO,
-            BindingResult bindingResult) {
-        if (bindingResult.hasErrors()) {
-            return buildErrorResponse(bindingResult);
-        }
-        UserDTO updated = userService.updateUser(id, userDTO);
-        if (updated == null) {
-            Map<String, Object> response = new HashMap<>();
-            response.put("status", "error");
-            response.put("message", "User not found with id: " + id);
-            return ResponseEntity.status(404).body(response);
-        }
-        Map<String, Object> response = new HashMap<>();
-        response.put("status", "success");
-        response.put("message", "User updated successfully");
-        response.put("user", updated);
-        return ResponseEntity.ok(response);
-    }
-
-    @DeleteMapping("/api/users/{id}")
-    @ResponseBody
-    public ResponseEntity<?> deleteUser(@PathVariable Long id) {
-        boolean deleted = userService.deleteUser(id);
-        if (!deleted) {
-            Map<String, Object> response = new HashMap<>();
-            response.put("status", "error");
-            response.put("message", "User not found with id: " + id);
-            return ResponseEntity.status(404).body(response);
-        }
-        Map<String, Object> response = new HashMap<>();
-        response.put("status", "success");
-        response.put("message", "User deleted successfully");
-        return ResponseEntity.ok(response);
-    }
-
-    private ResponseEntity<?> buildErrorResponse(BindingResult bindingResult) {
-        Map<String, String> errors = new HashMap<>();
-        for (FieldError error : bindingResult.getFieldErrors()) {
-            errors.put(error.getField(), error.getDefaultMessage());
-        }
-        Map<String, Object> response = new HashMap<>();
-        response.put("status", "error");
-        response.put("errors", errors);
-        return ResponseEntity.badRequest().body(response);
+    @GetMapping("/logout")
+    public String logout(HttpSession session) {
+        session.invalidate();
+        return "redirect:/login?loggedOut=true";
     }
 }

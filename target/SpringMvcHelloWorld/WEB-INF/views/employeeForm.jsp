@@ -38,6 +38,11 @@
 </head>
 <body>
     <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <span style="font-size: 0.9rem; color: #555;">Logged in as <strong>${sessionScope.loggedInUser}</strong></span>
+            <a href="${pageContext.request.contextPath}/logout" style="font-size: 0.9rem; color: #d32f2f;">Logout</a>
+        </div>
+
         <h1>Employee Registration</h1>
 
         <div id="successBanner" class="success-banner"></div>
@@ -87,11 +92,13 @@
                 position: document.getElementById('position').value
             };
 
-            // Send JSON to the API endpoint
+            // Send JSON to the JWT-protected API endpoint.
+            // The token was generated during login and stored in the session.
             fetch('${pageContext.request.contextPath}/api/register', {
                 method: 'POST',
                 headers: {
-                    'Content-Type': 'application/json'
+                    'Content-Type': 'application/json',
+                    'Authorization': 'Bearer ${sessionScope.jwtToken}'
                 },
                 body: JSON.stringify(data)
             })

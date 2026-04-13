@@ -15,4 +15,6 @@ public interface UserDAO {
     UserDTO update(Long id, UserDTO user);
 
     boolean delete(Long id);
+
+    UserDTO findByUsername(String username);
 }

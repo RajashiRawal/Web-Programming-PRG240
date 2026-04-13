@@ -49,4 +49,11 @@ public class UserDAOImpl implements UserDAO {
     public boolean delete(Long id) {
         return store.remove(id) != null;
     }
+
+    @Override
+    public UserDTO findByUsername(String username) {
+        return store.values().stream()
+                .filter(u -> username.equals(u.getUsername()))
+                .findFirst().orElse(null);
+    }
 }

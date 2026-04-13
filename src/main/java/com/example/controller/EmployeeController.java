@@ -26,18 +26,6 @@ public class EmployeeController {
         return "employeeForm";
     }
 
-    @PostMapping("/employee")
-    public String registerEmployee(
-            @RequestParam("name") String name,
-            @RequestParam("email") String email,
-            @RequestParam("contactNumber") String contactNumber,
-            @RequestParam("position") String position,
-            Model model) {
-        Employee employee = employeeService.registerEmployee(name, email, contactNumber, position);
-        model.addAttribute("employee", employee);
-        return "employeeSummary";
-    }
-
     @GetMapping("/register/summary")
     public String showSummary(
             @RequestParam("name") String name,
