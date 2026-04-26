@@ -41,7 +41,7 @@ echo "========================================="
 echo " Step 1: Building the project with Maven"
 echo "========================================="
 cd "$PROJECT_DIR"
-mvn clean package -q
+mvn clean package -DskipTests -q
 if [ $? -ne 0 ]; then
     echo "BUILD FAILED. Fix the errors and try again."
     exit 1

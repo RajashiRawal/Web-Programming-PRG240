@@ -1,0 +1,5 @@
+0:0:0:0:0:0:0:1 - - [26/Apr/2026:20:07:48 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 13504
+0:0:0:0:0:0:0:1 - - [26/Apr/2026:20:14:14 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 534
+0:0:0:0:0:0:0:1 - - [26/Apr/2026:20:14:16 +0545] "GET /SpringMvcHelloWorld/user HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [26/Apr/2026:20:14:17 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 7276
+0:0:0:0:0:0:0:1 - - [26/Apr/2026:20:14:17 +0545] "GET /SpringMvcHelloWorld/style.css HTTP/1.1" 404 760

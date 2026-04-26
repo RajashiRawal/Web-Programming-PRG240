@@ -1,0 +1,16 @@
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:21:13:31 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 534
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:21:13:31 +0545] "GET /SpringMvcHelloWorld/css/style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:21:14:49 +0545] "GET /SpringMvcHelloWorld/user HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:21:14:49 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 7276
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:21:14:49 +0545] "GET /SpringMvcHelloWorld/style.css HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:11:48 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 13924
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:12:54 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 13927
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:14:52 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 14227
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:15:54 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 14069
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:18:48 +0545] "GET /SpringMvcHelloWorld/booking.html HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:18:51 +0545] "GET /SpringMvcHelloWorld/foundation.html HTTP/1.1" 404 766
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:36:21 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 15171
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:36:29 +0545] "GET /SpringMvcHelloWorld/consultation.html HTTP/1.1" 404 768
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:36:33 +0545] "GET /SpringMvcHelloWorld/lipstick.html HTTP/1.1" 404 764
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:38:39 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 15171
+0:0:0:0:0:0:0:1 - - [23/Apr/2026:22:39:26 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 18775
