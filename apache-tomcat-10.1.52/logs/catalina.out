@@ -21171,3 +21171,221 @@ Caused by: jakarta.el.PropertyNotFoundException: Property [imageUrl] not found o
 
 
 Stacktrace:
+27-Apr-2026 07:24:35.821 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+27-Apr-2026 07:24:35.823 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+27-Apr-2026 07:24:35.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+27-Apr-2026 07:24:35.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Apr-2026 07:24:35.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+27-Apr-2026 07:24:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+27-Apr-2026 07:24:35.835 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+27-Apr-2026 07:24:35.937 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+27-Apr-2026 07:24:35.952 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [201] milliseconds
+27-Apr-2026 07:24:35.970 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Apr-2026 07:24:35.970 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+27-Apr-2026 07:24:35.979 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+27-Apr-2026 07:24:36.829 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+07:24:36.922 [main] INFO org.springframework.web.servlet.DispatcherServlet -- Initializing Servlet 'dispatcher'
+07:24:36.937 [main] DEBUG org.springframework.web.context.support.XmlWebApplicationContext -- Refreshing WebApplicationContext for namespace 'dispatcher-servlet'
+07:24:37.029 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/controller/AuthController.class]
+07:24:37.032 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/controller/EmployeeController.class]
+07:24:37.033 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/controller/HelloController.class]
+07:24:37.033 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/controller/LoginController.class]
+07:24:37.033 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/controller/ProductController.class]
+07:24:37.033 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/controller/UserController.class]
+07:24:37.034 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/dao/EmployeeDAOImpl.class]
+07:24:37.035 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/dao/ProductDAOImpl.class]
+07:24:37.035 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/dao/UserDAOImpl.class]
+07:24:37.035 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/security/JwtAuthInterceptor.class]
+07:24:37.035 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/security/JwtUtil.class]
+07:24:37.035 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/security/SessionAuthInterceptor.class]
+07:24:37.036 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/service/EmployeeService.class]
+07:24:37.036 [main] DEBUG org.springframework.context.annotation.ClassPathBeanDefinitionScanner -- Identified candidate component class: file [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld/WEB-INF/classes/com/example/service/UserService.class]
+07:24:37.071 [main] DEBUG org.springframework.beans.factory.xml.XmlBeanDefinitionReader -- Loaded 49 bean definitions from ServletContext resource [/WEB-INF/dispatcher-servlet.xml]
+07:24:37.091 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.annotation.internalConfigurationAnnotationProcessor'
+07:24:37.131 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerProcessor'
+07:24:37.132 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.event.internalEventListenerFactory'
+07:24:37.133 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.annotation.internalAutowiredAnnotationProcessor'
+07:24:37.134 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.context.annotation.internalCommonAnnotationProcessor'
+07:24:37.137 [main] DEBUG org.springframework.ui.context.support.UiApplicationContextUtils -- Unable to locate ThemeSource with name 'themeSource': using default [org.springframework.ui.context.support.ResourceBundleThemeSource@18247d9b]
+07:24:37.139 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'authController'
+07:24:37.144 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'jwtUtil'
+07:24:37.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'userService'
+07:24:37.149 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'userDAOImpl'
+07:24:37.150 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'employeeController'
+07:24:37.151 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'employeeService'
+07:24:37.153 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'employeeDAOImpl'
+07:24:37.154 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'jdbcTemplate'
+07:24:37.158 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'dataSource'
+07:24:37.160 [main] DEBUG org.springframework.jdbc.datasource.DriverManagerDataSource -- Loaded JDBC driver: org.h2.Driver
+07:24:37.161 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'employeeDAOImpl' via constructor to bean named 'jdbcTemplate'
+07:24:37.162 [main] DEBUG org.springframework.jdbc.core.JdbcTemplate -- Executing SQL statement [CREATE TABLE IF NOT EXISTS employees (id BIGINT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(255) NOT NULL, email VARCHAR(255) NOT NULL, contact_number VARCHAR(10) NOT NULL, position VARCHAR(255) NOT NULL)]
+07:24:37.164 [main] DEBUG org.springframework.jdbc.datasource.DataSourceUtils -- Fetching JDBC Connection from DataSource
+07:24:37.164 [main] DEBUG org.springframework.jdbc.datasource.DriverManagerDataSource -- Creating new JDBC DriverManager Connection to [jdbc:h2:file:./data/employeedb;AUTO_SERVER=TRUE]
+07:24:42.572 [main] INFO com.example.dao.EmployeeDAOImpl -- Employee table initialized successfully
+07:24:42.573 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Autowiring by type from bean name 'employeeService' via constructor to bean named 'employeeDAOImpl'
+07:24:42.573 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'helloController'
+07:24:42.574 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'productDAOImpl'
+07:24:42.575 [main] INFO org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor -- Autowired annotation should only be used on methods with parameters: public void com.example.dao.ProductDAOImpl.init()
+07:24:42.576 [main] DEBUG org.springframework.jdbc.core.JdbcTemplate -- Executing SQL statement [CREATE TABLE IF NOT EXISTS products (id BIGINT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(255) NOT NULL, subtitle VARCHAR(255), price DOUBLE NOT NULL, image_url VARCHAR(500), link VARCHAR(255))]
+07:24:42.576 [main] DEBUG org.springframework.jdbc.datasource.DataSourceUtils -- Fetching JDBC Connection from DataSource
+07:24:42.576 [main] DEBUG org.springframework.jdbc.datasource.DriverManagerDataSource -- Creating new JDBC DriverManager Connection to [jdbc:h2:file:./data/employeedb;AUTO_SERVER=TRUE]
+07:24:42.829 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'loginController'
+07:24:42.830 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'productController'
+07:24:42.831 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'userController'
+07:24:42.832 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'jwtAuthInterceptor'
+07:24:42.922 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'sessionAuthInterceptor'
+07:24:42.923 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcContentNegotiationManager'
+07:24:42.929 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcPathMatcher'
+07:24:42.929 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping'
+07:24:42.938 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcCorsConfigurations'
+07:24:42.938 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.handler.MappedInterceptor#0'
+07:24:42.939 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.format.support.FormattingConversionServiceFactoryBean#0'
+07:24:42.965 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.handler.MappedInterceptor#1'
+07:24:42.969 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.handler.MappedInterceptor#2'
+07:24:42.969 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.handler.MappedInterceptor#3'
+07:24:42.977 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.c.AuthController:
+	{POST [/api/auth/login]}: login(Map)
+	{POST [/api/auth/register]}: register(Map)
+07:24:42.982 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.c.EmployeeController:
+	{GET [/api/employees]}: getAllEmployees()
+	{GET [/api/employees/{id}]}: getEmployeeById(Long)
+	{PUT [/api/employees/{id}]}: updateEmployee(Long,Employee,BindingResult)
+	{DELETE [/api/employees/{id}]}: deleteEmployee(Long)
+	{POST [/api/employees]}: createEmployee(Employee,BindingResult)
+	{GET [/employee]}: showRegistrationForm()
+	{GET [/register/summary]}: showSummary(String,String,String,String,Model)
+	{POST [/api/register]}: registerEmployeeApi(Employee,BindingResult)
+07:24:42.988 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.c.HelloController:
+	{GET [/hello]}: hello(String,Model)
+	{GET [/about]}: about()
+	{GET [/blush]}: blush()
+	{GET [/booking]}: booking()
+	{GET [/consultation]}: consultation()
+	{GET [/contact]}: contact()
+	{GET [/foundation]}: foundation()
+	{GET [/lipstick]}: lipstick()
+	{GET [/mascara]}: mascara()
+	{GET [/home]}: index(Model)
+	{GET [/compact]}: compact()
+	{GET [/]}: home()
+07:24:42.990 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.c.LoginController:
+	{POST [/login]}: doLogin(String,String,HttpSession,Model)
+	{GET [/login]}: showLogin()
+	{GET [/register]}: showRegister()
+	{GET [/signup]}: showSignup()
+	{POST [/signup]}: doSignup(String,String,String,Model)
+	{GET [/logout]}: logout(HttpSession)
+07:24:42.992 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.c.ProductController:
+	{GET [/dashboard]}: showDashboard(HttpSession,Model)
+	{POST [/dashboard/add]}: addProduct(String,String,double,String,String,HttpSession)
+	{POST [/api/products]}: addProductApi(Map)
+	{GET [/api/products]}: getAllProductsApi()
+07:24:42.993 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 
+	c.e.c.UserController:
+	{GET [/user/summary]}: showSummary(String,String,String,String,Model)
+	{GET [/api/users]}: getAllUsers()
+	{GET [/api/users/{id}]}: getUserById(Long)
+	{PUT [/api/users/{id}]}: updateUser(Long,UserDTO,BindingResult)
+	{DELETE [/api/users/{id}]}: deleteUser(Long)
+	{GET [/user]}: showUserHome()
+	{POST [/api/users]}: createUser(User,BindingResult)
+07:24:42.996 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- 39 mappings in 'org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping'
+07:24:42.996 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean#0'
+07:24:43.009 [main] DEBUG org.jboss.logging -- Logging Provider: org.jboss.logging.Slf4jLoggerProvider
+07:24:43.009 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 8.0.1.Final
+07:24:43.023 [main] DEBUG org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator -- Loaded expression factory via original TCCL
+07:24:43.023 [main] DEBUG org.hibernate.validator.internal.engine.AbstractConfigurationImpl -- Setting custom MessageInterpolator of type org.springframework.validation.beanvalidation.LocaleContextMessageInterpolator
+07:24:43.024 [main] DEBUG org.hibernate.validator.internal.engine.AbstractConfigurationImpl -- Setting custom ConstraintValidatorFactory of type org.springframework.validation.beanvalidation.SpringConstraintValidatorFactory
+07:24:43.025 [main] DEBUG org.hibernate.validator.internal.xml.config.ValidationXmlParser -- Trying to load META-INF/validation.xml for XML based Validator configuration.
+07:24:43.026 [main] DEBUG org.hibernate.validator.internal.xml.config.ResourceLoaderHelper -- Trying to load META-INF/validation.xml via user class loader
+07:24:43.026 [main] DEBUG org.hibernate.validator.internal.xml.config.ResourceLoaderHelper -- Trying to load META-INF/validation.xml via TCCL
+07:24:43.026 [main] DEBUG org.hibernate.validator.internal.xml.config.ResourceLoaderHelper -- Trying to load META-INF/validation.xml via Hibernate Validator's class loader
+07:24:43.026 [main] DEBUG org.hibernate.validator.internal.xml.config.ValidationXmlParser -- No META-INF/validation.xml found. Using annotation based configuration only.
+07:24:43.027 [main] DEBUG org.hibernate.validator.internal.engine.resolver.TraversableResolvers -- Cannot find jakarta.persistence.Persistence on classpath. Assuming non JPA 2 environment. All properties will per default be traversable.
+07:24:43.088 [main] DEBUG org.hibernate.validator.internal.engine.ValidatorFactoryConfigurationHelper -- HV000252: Using org.hibernate.validator.internal.engine.DefaultPropertyNodeNameProvider as property node name provider.
+07:24:43.091 [main] DEBUG org.hibernate.validator.internal.engine.ValidatorFactoryConfigurationHelper -- HV000234: Using org.springframework.validation.beanvalidation.LocaleContextMessageInterpolator as ValidatorFactory-scoped message interpolator.
+07:24:43.091 [main] DEBUG org.hibernate.validator.internal.engine.ValidatorFactoryConfigurationHelper -- HV000234: Using org.hibernate.validator.internal.engine.resolver.TraverseAllTraversableResolver as ValidatorFactory-scoped traversable resolver.
+07:24:43.091 [main] DEBUG org.hibernate.validator.internal.engine.ValidatorFactoryConfigurationHelper -- HV000234: Using org.hibernate.validator.internal.util.ExecutableParameterNameProvider as ValidatorFactory-scoped parameter name provider.
+07:24:43.091 [main] DEBUG org.hibernate.validator.internal.engine.ValidatorFactoryConfigurationHelper -- HV000234: Using org.hibernate.validator.internal.engine.DefaultClockProvider as ValidatorFactory-scoped clock provider.
+07:24:43.091 [main] DEBUG org.hibernate.validator.internal.engine.ValidatorFactoryConfigurationHelper -- HV000234: Using org.hibernate.validator.internal.engine.scripting.DefaultScriptEvaluatorFactory as ValidatorFactory-scoped script evaluator factory.
+07:24:43.101 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter'
+07:24:43.118 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter -- ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+07:24:43.126 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.view.InternalResourceViewResolver#0'
+07:24:43.129 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'localeResolver'
+07:24:43.138 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcUriComponentsContributor'
+07:24:43.140 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter -- ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+07:24:43.142 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver#0'
+07:24:43.146 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver -- ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+07:24:43.146 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.annotation.ResponseStatusExceptionResolver#0'
+07:24:43.146 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver#0'
+07:24:43.147 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.handler.BeanNameUrlHandlerMapping'
+07:24:43.147 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 'org.springframework.web.servlet.handler.BeanNameUrlHandlerMapping' {}
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'themeResolver'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'viewNameTranslator'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'flashMapManager'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcResourceUrlProvider'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'mvcUrlPathHelper'
+07:24:43.148 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.resource.ResourceHttpRequestHandler#0'
+07:24:43.151 [main] DEBUG org.springframework.beans.factory.support.DefaultListableBeanFactory -- Creating shared instance of singleton bean 'org.springframework.web.servlet.handler.SimpleUrlHandlerMapping#0'
+07:24:43.152 [main] DEBUG _org.springframework.web.servlet.HandlerMapping.Mappings -- 'org.springframework.web.servlet.handler.SimpleUrlHandlerMapping#0' {/css/**=ResourceHttpRequestHandler [ServletContext [/css/]]}
+07:24:43.157 [main] DEBUG org.springframework.web.servlet.DispatcherServlet -- Detected AcceptHeaderLocaleResolver
+07:24:43.157 [main] DEBUG org.springframework.web.servlet.DispatcherServlet -- Detected FixedThemeResolver
+07:24:43.157 [main] DEBUG org.springframework.web.servlet.DispatcherServlet -- Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@467310c6
+07:24:43.157 [main] DEBUG org.springframework.web.servlet.DispatcherServlet -- Detected org.springframework.web.servlet.support.SessionFlashMapManager@72bb0640
+07:24:43.158 [main] DEBUG org.springframework.web.servlet.DispatcherServlet -- enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+07:24:43.159 [main] INFO org.springframework.web.servlet.DispatcherServlet -- Completed initialization in 6235 ms
+27-Apr-2026 07:24:43.163 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [7,184] ms
+27-Apr-2026 07:24:43.163 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+27-Apr-2026 07:24:43.172 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [9] ms
+27-Apr-2026 07:24:43.172 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+27-Apr-2026 07:24:43.183 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [11] ms
+27-Apr-2026 07:24:43.183 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+27-Apr-2026 07:24:43.243 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [60] ms
+27-Apr-2026 07:24:43.243 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+27-Apr-2026 07:24:43.251 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [8] ms
+27-Apr-2026 07:24:43.251 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+27-Apr-2026 07:24:43.258 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [7] ms
+27-Apr-2026 07:24:43.259 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+27-Apr-2026 07:24:43.265 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [7311] milliseconds
+07:24:43.291 [http-nio-8080-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet -- GET "/SpringMvcHelloWorld/hello", parameters={}
+07:24:43.297 [http-nio-8080-exec-1] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- Mapped to com.example.controller.HelloController#hello(String, Model)
+07:24:43.311 [http-nio-8080-exec-1] DEBUG org.springframework.web.servlet.view.JstlView -- View name [hello], model {greeting=Hello, World!}
+07:24:43.313 [http-nio-8080-exec-1] DEBUG org.springframework.web.servlet.view.JstlView -- Forwarding to [/WEB-INF/views/hello.jsp]
+07:24:43.728 [http-nio-8080-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet -- Completed 200 OK
+07:24:45.799 [http-nio-8080-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet -- GET "/SpringMvcHelloWorld/user", parameters={}
+07:24:45.800 [http-nio-8080-exec-2] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- Mapped to com.example.controller.UserController#showUserHome()
+07:24:45.805 [http-nio-8080-exec-2] DEBUG org.springframework.web.servlet.view.RedirectView -- View name [redirect:], model {}
+07:24:45.807 [http-nio-8080-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet -- Completed 302 FOUND
+07:24:45.811 [http-nio-8080-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet -- GET "/SpringMvcHelloWorld/home", parameters={}
+07:24:45.812 [http-nio-8080-exec-3] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping -- Mapped to com.example.controller.HelloController#index(Model)
+07:24:45.814 [http-nio-8080-exec-3] DEBUG org.springframework.jdbc.core.JdbcTemplate -- Executing SQL query [SELECT * FROM products]
+07:24:45.814 [http-nio-8080-exec-3] DEBUG org.springframework.jdbc.datasource.DataSourceUtils -- Fetching JDBC Connection from DataSource
+07:24:45.814 [http-nio-8080-exec-3] DEBUG org.springframework.jdbc.datasource.DriverManagerDataSource -- Creating new JDBC DriverManager Connection to [jdbc:h2:file:./data/employeedb;AUTO_SERVER=TRUE]
+07:24:46.094 [http-nio-8080-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet -- Failed to complete request: org.springframework.jdbc.BadSqlGrammarException: StatementCallback; bad SQL grammar [SELECT * FROM products]

@@ -1,4 +1,3 @@
-<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -143,33 +142,63 @@
 <section class="products-section" id="gallery">
 <div class="container">
   <div class="text-center">
-    <p class="section-tag">✦ Our Collection</p>
+    <p class="section-tag"> Our Collection</p>
     <h2 class="section-title">Premium Products</h2>
   </div>
   <div class="row g-4">
-    <c:choose>
-      <c:when test="${empty products}">
-        <div class="col-12 text-center" style="padding:40px; color:#bbb; font-size:15px;">
-          No products available yet.
-        </div>
-      </c:when>
-      <c:otherwise>
-        <c:forEach var="p" items="${products}">
-          <div class="col-sm-6 col-lg-3">
-            <div class="product-card">
-              <a href="${pageContext.request.contextPath}${p.link}" class="text-decoration-none">
-                <img src="${p.imageUrl}" alt="${p.name}">
-                <div class="product-body">
-                  <div class="product-name">${p.name}</div>
-                  <div class="product-sub">${p.subtitle}</div>
-                  <span class="shop-now">Shop Now &rarr;</span>
-                </div>
-              </a>
-            </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <a href="${pageContext.request.contextPath}/lipstick" class="text-decoration-none">
+          <img src="https://img.drz.lazcdn.com/static/np/p/75a9d5d0c684f4dac7549f16215d6454.jpg" alt="Lipstick">
+          <div class="product-body">
+            <div class="product-name">Lipstick</div>
+            <div class="product-sub">Rich & Long-lasting</div>
+            <span class="shop-now">Shop Now &rarr;</span>
           </div>
-        </c:forEach>
-      </c:otherwise>
-    </c:choose>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <a href="${pageContext.request.contextPath}/foundation" class="text-decoration-none">
+          <img src="https://media6.ppl-media.com/mediafiles/blogs/maybelline_fit_me_l_51f94da4c2.jpg" alt="Foundation">
+          <div class="product-body">
+            <div class="product-name">Foundation</div>
+            <div class="product-sub">Flawless Coverage</div>
+            <span class="shop-now">Shop Now &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <a href="${pageContext.request.contextPath}/mascara" class="text-decoration-none">
+          <img src="https://static-01.daraz.com.np/p/6d47027e90ec8f5088c98415cbea7e18.jpg" alt="Mascara">
+          <div class="product-body">
+            <div class="product-name">Mascara</div>
+            <div class="product-sub">Volume & Length</div>
+            <span class="shop-now">Shop Now &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3">
+      <div class="product-card">
+        <a href="${pageContext.request.contextPath}/compact" class="text-decoration-none">
+          <img src="https://img.drz.lazcdn.com/static/np/p/1e4aa13e787f681c0cd14819fca70926.jpg" alt="Compact Powder">
+          <div class="product-body">
+            <div class="product-name">Compact Powder</div>
+            <div class="product-sub">Matte Finish</div>
+            <span class="shop-now">Shop Now &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
   </div>
 </div>
 </section>
