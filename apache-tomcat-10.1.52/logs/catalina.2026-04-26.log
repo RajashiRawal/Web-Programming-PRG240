@@ -50,3 +50,377 @@
 26-Apr-2026 20:14:14.668 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
 26-Apr-2026 20:14:14.672 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
 26-Apr-2026 20:14:14.679 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2113] milliseconds
+26-Apr-2026 20:57:19.921 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Reloading context [/SpringMvcHelloWorld]
+26-Apr-2026 20:57:19.923 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/SpringMvcHelloWorld] has started
+26-Apr-2026 20:57:19.954 WARNING [Catalina-utility-2] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 20:57:20.734 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 20:57:21.666 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/SpringMvcHelloWorld] is completed
+26-Apr-2026 20:58:11.692 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Reloading context [/SpringMvcHelloWorld]
+26-Apr-2026 20:58:11.692 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/SpringMvcHelloWorld] has started
+26-Apr-2026 20:58:11.699 WARNING [Catalina-utility-2] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 20:58:12.297 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 20:58:13.230 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/SpringMvcHelloWorld] is completed
+26-Apr-2026 20:58:25.724 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 20:58:25.725 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 20:58:25.726 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 20:58:25.733 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 20:58:25.736 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 20:58:25.739 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 20:58:27.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 20:58:27.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 20:58:27.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 20:58:27.997 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 20:58:27.998 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 20:58:28.004 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 20:58:28.117 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 20:58:28.135 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [227] milliseconds
+26-Apr-2026 20:58:28.157 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 20:58:28.157 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 20:58:28.168 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 20:58:29.073 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 20:58:30.233 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,065] ms
+26-Apr-2026 20:58:30.234 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 20:58:30.244 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [10] ms
+26-Apr-2026 20:58:30.244 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 20:58:30.260 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [16] ms
+26-Apr-2026 20:58:30.260 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 20:58:30.332 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [72] ms
+26-Apr-2026 20:58:30.332 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 20:58:30.339 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [7] ms
+26-Apr-2026 20:58:30.339 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 20:58:30.347 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [7] ms
+26-Apr-2026 20:58:30.349 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 20:58:30.354 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2219] milliseconds
+26-Apr-2026 21:03:21.300 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 21:03:21.301 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:03:21.302 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 21:03:21.320 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 21:03:21.326 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:03:21.342 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:03:23.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 21:03:23.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 21:03:23.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:03:23.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:03:23.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:03:23.586 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 21:03:23.593 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 21:03:23.707 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:03:23.723 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [226] milliseconds
+26-Apr-2026 21:03:23.744 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 21:03:23.744 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 21:03:23.753 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 21:03:24.680 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 21:03:25.861 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,107] ms
+26-Apr-2026 21:03:25.861 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 21:03:25.871 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [10] ms
+26-Apr-2026 21:03:25.871 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 21:03:25.884 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [13] ms
+26-Apr-2026 21:03:25.884 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 21:03:25.960 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [76] ms
+26-Apr-2026 21:03:25.960 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 21:03:25.966 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [6] ms
+26-Apr-2026 21:03:25.967 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 21:03:25.974 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [7] ms
+26-Apr-2026 21:03:25.976 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:03:25.981 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2258] milliseconds
+26-Apr-2026 21:06:02.022 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 21:06:02.024 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:06:02.026 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 21:06:02.047 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 21:06:02.053 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:06:02.064 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:06:04.284 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:06:04.286 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:06:04.291 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:06:04.292 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 21:06:04.298 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 21:06:04.401 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:06:04.417 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [202] milliseconds
+26-Apr-2026 21:06:04.434 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 21:06:04.434 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 21:06:04.445 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 21:06:05.355 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 21:06:06.487 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,042] ms
+26-Apr-2026 21:06:06.487 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 21:06:06.498 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [11] ms
+26-Apr-2026 21:06:06.498 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 21:06:06.512 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [14] ms
+26-Apr-2026 21:06:06.512 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 21:06:06.586 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [73] ms
+26-Apr-2026 21:06:06.586 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 21:06:06.591 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [5] ms
+26-Apr-2026 21:06:06.591 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 21:06:06.603 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [12] ms
+26-Apr-2026 21:06:06.605 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:06:06.612 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2195] milliseconds
+26-Apr-2026 21:44:37.731 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 21:44:37.733 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:44:37.735 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 21:44:37.754 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 21:44:37.759 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:44:37.774 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:44:39.959 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 21:44:39.961 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 21:44:39.961 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 21:44:39.961 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:44:39.962 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 21:44:39.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 21:44:39.970 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 21:44:39.970 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:44:39.970 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:44:39.970 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 21:44:39.977 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 21:44:40.078 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:44:40.093 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [201] milliseconds
+26-Apr-2026 21:44:40.110 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 21:44:40.110 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 21:44:40.119 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 21:44:40.942 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 21:44:42.233 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,114] ms
+26-Apr-2026 21:44:42.234 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 21:44:42.243 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [9] ms
+26-Apr-2026 21:44:42.243 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 21:44:42.253 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [10] ms
+26-Apr-2026 21:44:42.253 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 21:44:42.313 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [60] ms
+26-Apr-2026 21:44:42.313 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 21:44:42.322 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [9] ms
+26-Apr-2026 21:44:42.322 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 21:44:42.328 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
+26-Apr-2026 21:44:42.330 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:44:42.336 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2242] milliseconds
+26-Apr-2026 21:54:30.487 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 21:54:30.488 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:54:30.489 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 21:54:30.505 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 21:54:30.512 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:54:30.514 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:54:32.715 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 21:54:32.717 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:54:32.718 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:54:32.725 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:54:32.726 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 21:54:32.731 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 21:54:32.828 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:54:32.842 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [190] milliseconds
+26-Apr-2026 21:54:32.857 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 21:54:32.858 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 21:54:32.866 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 21:54:33.671 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 21:54:34.962 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,095] ms
+26-Apr-2026 21:54:34.962 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 21:54:34.971 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [9] ms
+26-Apr-2026 21:54:34.971 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 21:54:34.981 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [10] ms
+26-Apr-2026 21:54:34.981 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 21:54:35.039 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [58] ms
+26-Apr-2026 21:54:35.039 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 21:54:35.048 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [9] ms
+26-Apr-2026 21:54:35.048 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 21:54:35.055 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [7] ms
+26-Apr-2026 21:54:35.056 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:54:35.061 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2219] milliseconds
+26-Apr-2026 21:58:13.682 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 21:58:13.684 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:58:13.685 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 21:58:13.704 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 21:58:13.708 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:58:13.711 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:58:15.929 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:58:15.931 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 21:58:15.936 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 21:58:15.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 21:58:15.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 21:58:15.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 21:58:15.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:58:15.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 21:58:15.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 21:58:15.942 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 21:58:16.035 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:58:16.049 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [184] milliseconds
+26-Apr-2026 21:58:16.064 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 21:58:16.064 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 21:58:16.072 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 21:58:16.926 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 21:58:18.250 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,178] ms
+26-Apr-2026 21:58:18.250 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 21:58:18.261 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [11] ms
+26-Apr-2026 21:58:18.261 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 21:58:18.271 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [10] ms
+26-Apr-2026 21:58:18.271 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 21:58:18.330 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [59] ms
+26-Apr-2026 21:58:18.331 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 21:58:18.336 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [5] ms
+26-Apr-2026 21:58:18.336 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 21:58:18.343 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [7] ms
+26-Apr-2026 21:58:18.344 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 21:58:18.351 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2302] milliseconds
+26-Apr-2026 22:00:28.886 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+26-Apr-2026 22:00:28.886 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 22:00:28.888 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+26-Apr-2026 22:00:28.897 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [SpringMvcHelloWorld] registered the JDBC driver [org.h2.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+26-Apr-2026 22:00:28.901 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 22:00:28.912 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 22:00:31.125 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            15.7.1
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/homebrew/Cellar/openjdk@17/17.0.18/libexec/openjdk.jdk/Contents/Home
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.18+0
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Homebrew
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 22:00:31.127 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 22:00:31.132 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/conf/logging.properties
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52
+26-Apr-2026 22:00:31.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/temp
+26-Apr-2026 22:00:31.138 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/rajashirawal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+26-Apr-2026 22:00:31.234 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 22:00:31.248 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [185] milliseconds
+26-Apr-2026 22:00:31.263 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Apr-2026 22:00:31.264 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+26-Apr-2026 22:00:31.271 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war]
+26-Apr-2026 22:00:32.123 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+26-Apr-2026 22:00:33.376 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/SpringMvcHelloWorld.war] has finished in [2,105] ms
+26-Apr-2026 22:00:33.376 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs]
+26-Apr-2026 22:00:33.387 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/docs] has finished in [11] ms
+26-Apr-2026 22:00:33.387 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager]
+26-Apr-2026 22:00:33.400 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/manager] has finished in [13] ms
+26-Apr-2026 22:00:33.400 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples]
+26-Apr-2026 22:00:33.463 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/examples] has finished in [63] ms
+26-Apr-2026 22:00:33.463 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT]
+26-Apr-2026 22:00:33.468 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/ROOT] has finished in [5] ms
+26-Apr-2026 22:00:33.468 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager]
+26-Apr-2026 22:00:33.474 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/rajashirawal/Downloads/SpringMvcHelloWorld 1/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
+26-Apr-2026 22:00:33.475 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Apr-2026 22:00:33.480 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2231] milliseconds

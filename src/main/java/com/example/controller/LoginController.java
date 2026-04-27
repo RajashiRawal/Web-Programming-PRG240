@@ -31,7 +31,7 @@ public class LoginController {
             Model model) {
         if (userService.authenticate(username, password)) {
             session.setAttribute("loggedInUser", username);
-            return "redirect:/employee";
+            return "redirect:/dashboard";
         }
         model.addAttribute("error", "Invalid username or password.");
         return "login";

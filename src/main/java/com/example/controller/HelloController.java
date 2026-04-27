@@ -1,5 +1,7 @@
 package com.example.controller;
 
+import com.example.dao.ProductDAO;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -67,9 +69,39 @@ public class HelloController {
         return "hello";
     }
 
+    @Autowired
+    private ProductDAO productDAO;
+
     @GetMapping("/home")
-    public String index() {
-        // Return the view name - ViewResolver will resolve this to /WEB-INF/views/hello.jsp
+    public String index(Model model) {
+        model.addAttribute("products", productDAO.findAll());
         return "index";
     }
+
+    @GetMapping("/about")
+    public String about() { return "about"; }
+
+    @GetMapping("/blush")
+    public String blush() { return "blush"; }
+
+    @GetMapping("/booking")
+    public String booking() { return "booking"; }
+
+    @GetMapping("/compact")
+    public String compact() { return "compact"; }
+
+    @GetMapping("/consultation")
+    public String consultation() { return "consultation"; }
+
+    @GetMapping("/contact")
+    public String contact() { return "contact"; }
+
+    @GetMapping("/foundation")
+    public String foundation() { return "foundation"; }
+
+    @GetMapping("/lipstick")
+    public String lipstick() { return "lipstick"; }
+
+    @GetMapping("/mascara")
+    public String mascara() { return "mascara"; }
 }
